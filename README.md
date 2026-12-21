@@ -22,8 +22,14 @@ python3 examples/vision_check.py ./sample.png "请检查这张界面截图是否
 ```
 
 ## 目录结构
-- `examples/vision_check.py`：零依赖 Python 视觉质检脚本（标准库 `urllib`，无需额外装包）
-- `docs/agent-integration.md`：接入 `opencode` / `Mira` / 飞书卡片的实践要点（即将补充）
+- `examples/vision_check.py`：零依赖 Python 视觉质检 CLI（支持 `--json` 容错提取与自动重试）
+- `docs/agent-integration.md`：接入 `opencode` / `Mira` / 飞书卡片实战指南与排障
+- `tests/test_vision_check.py`：零密钥单元测试
+
+## 本地验证
+```bash
+python3 -m unittest discover -s tests -v
+```
 
 ## 致谢
 感谢 OpenBMB 社区与面壁智能开源 MiniCPM 系列模型。
