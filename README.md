@@ -1,5 +1,8 @@
 # MiniCPM-V-4.7 中文零门槛实战指南（API + Agent 接入）
 
+![minicpm-v-quickstart-zh cover](assets/cover.png)
+
+
 > 作者：汤彪龙（tom） · 个人开发者 · 联系邮箱：`6691770@qq.com`
 >
 > 面向 OpenBMB / MiniCPM 全球大使计划的开源中文实践仓库，帮助开发者在 5 分钟内将 `MiniCPM-V-4.7-35B-A3B` / `MiniCPM-V-4.7-1B` 接入日常脚本与多智能体工作流。
